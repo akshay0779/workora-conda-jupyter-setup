@@ -1,0 +1,12 @@
+name: ai-pipeline-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - jupyterlab>=4.0
+      - ipykernel
+      - numpy>=1.26
+      - pandas>=2.2
